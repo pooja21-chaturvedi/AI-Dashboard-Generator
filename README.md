@@ -149,7 +149,7 @@ AI-Dashboard-Generator/
 ### Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_LINK
+https://github.com/pooja21-chaturvedi/AI-Dashboard-Generator.git
 ```
 
 ### Move into the project directory
